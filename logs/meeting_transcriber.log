@@ -1,0 +1,179 @@
+2026-02-11 09:38:35 - __main__ - INFO - [run_meeting_transcriber.py:192] - ============================================================
+2026-02-11 09:38:35 - __main__ - INFO - [run_meeting_transcriber.py:193] - Meeting Transcriber Pipeline
+2026-02-11 09:38:35 - __main__ - INFO - [run_meeting_transcriber.py:194] - ============================================================
+2026-02-11 09:38:35 - __main__ - INFO - [run_meeting_transcriber.py:203] - Loading configuration...
+2026-02-11 09:38:35 - __main__ - INFO - [run_meeting_transcriber.py:217] - Creating workflow...
+2026-02-11 09:38:35 - graph.workflow - INFO - [workflow.py:32] - Initializing agents...
+2026-02-11 09:38:35 - models.diarization.pyannote_wrapper - INFO - [pyannote_wrapper.py:37] - Initializing pyannote pipeline on cpu
+2026-02-11 09:38:35 - models.diarization.pyannote_wrapper - ERROR - [pyannote_wrapper.py:50] - Failed to load pyannote pipeline: Pipeline.from_pretrained() got an unexpected keyword argument 'use_auth_token'
+2026-02-12 22:11:11 - __main__ - INFO - [run_meeting_transcriber.py:192] - ============================================================
+2026-02-12 22:11:11 - __main__ - INFO - [run_meeting_transcriber.py:193] - Meeting Transcriber Pipeline
+2026-02-12 22:11:11 - __main__ - INFO - [run_meeting_transcriber.py:194] - ============================================================
+2026-02-12 22:11:11 - __main__ - INFO - [run_meeting_transcriber.py:203] - Loading configuration...
+2026-02-12 22:11:11 - __main__ - INFO - [run_meeting_transcriber.py:207] - Processing: data\downloads\test_audio_1_converted.wav
+2026-02-12 22:11:11 - __main__ - INFO - [run_meeting_transcriber.py:217] - Creating workflow...
+2026-02-12 22:11:11 - graph.workflow - INFO - [workflow.py:32] - Initializing agents...
+2026-02-12 22:11:11 - models.diarization.pyannote_wrapper - INFO - [pyannote_wrapper.py:51] - Initializing pyannote pipeline on cpu
+2026-02-12 22:11:12 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/speaker-diarization-3.1/resolve/main/config.yaml "HTTP/1.1 401 Unauthorized"
+2026-02-12 22:11:13 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/segmentation-3.0/resolve/main/pytorch_model.bin "HTTP/1.1 401 Unauthorized"
+2026-02-12 22:11:13 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/main/plda/xvec_transform.npz "HTTP/1.1 401 Unauthorized"
+2026-02-12 22:11:14 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/main/plda/plda.npz "HTTP/1.1 401 Unauthorized"
+2026-02-12 22:11:14 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-02-12 22:11:14 - agents.diarization_agent - INFO - [diarization_agent.py:39] - Diarization agent initialized
+2026-02-12 22:11:14 - agents.segmentation_agent - INFO - [segmentation_agent.py:39] - Segmentation agent initialized
+2026-02-12 22:11:14 - models.transcription.whisper_wrapper - INFO - [whisper_wrapper.py:35] - Loading Whisper base (faster) on cuda
+2026-02-12 22:11:33 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-02-12 22:11:33 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-12 22:11:33 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/config.json "HTTP/1.1 200 OK"
+2026-02-12 22:11:33 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-02-12 22:11:33 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/model.bin "HTTP/1.1 302 Found"
+2026-02-12 22:11:33 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-12 22:11:33 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/config.json "HTTP/1.1 200 OK"
+2026-02-12 22:11:33 - huggingface_hub.utils._http - WARNING - [_http.py:779] - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-12 22:11:33 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/vocabulary.txt "HTTP/1.1 200 OK"
+2026-02-12 22:11:33 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/tokenizer.json "HTTP/1.1 200 OK"
+2026-02-12 22:11:33 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/tokenizer.json "HTTP/1.1 200 OK"
+2026-02-12 22:11:33 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/vocabulary.txt "HTTP/1.1 200 OK"
+2026-02-12 22:11:34 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/xet-read-token/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66 "HTTP/1.1 200 OK"
+2026-02-12 22:12:22 - agents.transcription_agent - INFO - [transcription_agent.py:46] - Transcription agent initialized with Whisper
+2026-02-12 22:12:27 - models.llm.ollama_client - ERROR - [ollama_client.py:44] - Failed to connect to Ollama: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/tags (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-12 22:24:45 - __main__ - INFO - [run_meeting_transcriber.py:192] - ============================================================
+2026-02-12 22:24:45 - __main__ - INFO - [run_meeting_transcriber.py:193] - Meeting Transcriber Pipeline
+2026-02-12 22:24:45 - __main__ - INFO - [run_meeting_transcriber.py:194] - ============================================================
+2026-02-12 22:24:45 - __main__ - INFO - [run_meeting_transcriber.py:203] - Loading configuration...
+2026-02-12 22:24:45 - __main__ - INFO - [run_meeting_transcriber.py:207] - Processing: data\downloads\test_audio_1_converted.wav
+2026-02-12 22:24:45 - __main__ - INFO - [run_meeting_transcriber.py:217] - Creating workflow...
+2026-02-12 22:24:45 - graph.workflow - INFO - [workflow.py:32] - Initializing agents...
+2026-02-12 22:24:45 - models.diarization.pyannote_wrapper - INFO - [pyannote_wrapper.py:51] - Initializing pyannote pipeline on cpu
+2026-02-12 22:24:46 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/speaker-diarization-3.1/resolve/main/config.yaml "HTTP/1.1 401 Unauthorized"
+2026-02-12 22:24:46 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/segmentation-3.0/resolve/main/pytorch_model.bin "HTTP/1.1 401 Unauthorized"
+2026-02-12 22:24:47 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/main/plda/xvec_transform.npz "HTTP/1.1 401 Unauthorized"
+2026-02-12 22:24:47 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/main/plda/plda.npz "HTTP/1.1 401 Unauthorized"
+2026-02-12 22:24:48 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-02-12 22:24:48 - agents.diarization_agent - INFO - [diarization_agent.py:39] - Diarization agent initialized
+2026-02-12 22:24:48 - agents.segmentation_agent - INFO - [segmentation_agent.py:39] - Segmentation agent initialized
+2026-02-12 22:24:48 - models.transcription.whisper_wrapper - INFO - [whisper_wrapper.py:35] - Loading Whisper base (faster) on cuda
+2026-02-12 22:24:48 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-02-12 22:24:49 - agents.transcription_agent - INFO - [transcription_agent.py:46] - Transcription agent initialized with Whisper
+2026-02-12 22:24:56 - models.llm.ollama_client - ERROR - [ollama_client.py:44] - Failed to connect to Ollama: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=5)
+2026-02-12 22:27:32 - __main__ - INFO - [run_meeting_transcriber.py:192] - ============================================================
+2026-02-12 22:27:32 - __main__ - INFO - [run_meeting_transcriber.py:193] - Meeting Transcriber Pipeline
+2026-02-12 22:27:32 - __main__ - INFO - [run_meeting_transcriber.py:194] - ============================================================
+2026-02-12 22:27:32 - __main__ - INFO - [run_meeting_transcriber.py:203] - Loading configuration...
+2026-02-12 22:27:32 - __main__ - INFO - [run_meeting_transcriber.py:207] - Processing: data\downloads\test_audio_1_converted.wav
+2026-02-12 22:27:32 - __main__ - INFO - [run_meeting_transcriber.py:217] - Creating workflow...
+2026-02-12 22:27:32 - graph.workflow - INFO - [workflow.py:32] - Initializing agents...
+2026-02-12 22:27:32 - models.diarization.pyannote_wrapper - INFO - [pyannote_wrapper.py:51] - Initializing pyannote pipeline on cpu
+2026-02-12 22:27:33 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/speaker-diarization-3.1/resolve/main/config.yaml "HTTP/1.1 401 Unauthorized"
+2026-02-12 22:27:33 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/segmentation-3.0/resolve/main/pytorch_model.bin "HTTP/1.1 401 Unauthorized"
+2026-02-12 22:27:34 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/main/plda/xvec_transform.npz "HTTP/1.1 401 Unauthorized"
+2026-02-12 22:27:34 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/main/plda/plda.npz "HTTP/1.1 401 Unauthorized"
+2026-02-12 22:27:34 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-02-12 22:27:35 - agents.diarization_agent - INFO - [diarization_agent.py:39] - Diarization agent initialized
+2026-02-12 22:27:35 - agents.segmentation_agent - INFO - [segmentation_agent.py:39] - Segmentation agent initialized
+2026-02-12 22:27:35 - models.transcription.whisper_wrapper - INFO - [whisper_wrapper.py:35] - Loading Whisper base (faster) on cuda
+2026-02-12 22:27:35 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-02-12 22:27:36 - agents.transcription_agent - INFO - [transcription_agent.py:46] - Transcription agent initialized with Whisper
+2026-02-12 22:27:38 - models.llm.ollama_client - INFO - [ollama_client.py:42] - Connected to Ollama at http://localhost:11434
+2026-02-12 22:27:38 - agents.speaker_summary_agent - INFO - [speaker_summary_agent.py:36] - Speaker summary agent initialized with gemma3n-e2b
+2026-02-12 22:27:40 - models.llm.ollama_client - INFO - [ollama_client.py:42] - Connected to Ollama at http://localhost:11434
+2026-02-12 22:27:40 - agents.meeting_summary_agent - INFO - [meeting_summary_agent.py:35] - Meeting summary agent initialized with gemma3n-e2b
+2026-02-12 22:27:40 - agents.quality_control_agent - INFO - [quality_control_agent.py:35] - Quality control agent initialized
+2026-02-12 22:27:40 - graph.workflow - INFO - [workflow.py:70] - Building LangGraph workflow...
+2026-02-12 22:27:40 - graph.workflow - INFO - [workflow.py:109] - LangGraph workflow built successfully
+2026-02-12 22:27:40 - graph.workflow - INFO - [workflow.py:61] - Workflow initialized successfully
+2026-02-12 22:27:40 - __main__ - INFO - [run_meeting_transcriber.py:220] - Starting processing...
+2026-02-12 22:27:40 - graph.workflow - INFO - [workflow.py:145] - Starting workflow for data\downloads\test_audio_1_converted.wav
+2026-02-12 22:27:40 - agents.diarization_agent - INFO - [diarization_agent.py:51] - Starting diarization for data\downloads\test_audio_1_converted.wav
+2026-02-12 22:27:40 - models.diarization.pyannote_wrapper - INFO - [pyannote_wrapper.py:94] - Starting diarization for data\downloads\test_audio_1_converted.wav
+2026-02-12 22:32:46 - models.diarization.pyannote_wrapper - INFO - [pyannote_wrapper.py:117] - Diarization complete: 128 segments, 4 speakers
+2026-02-12 22:32:46 - agents.diarization_agent - INFO - [diarization_agent.py:97] - Diarization complete: 128 segments, 4 speakers
+2026-02-12 22:32:46 - agents.diarization_agent - INFO - [diarization_agent.py:107] - Cached diarization to data\cache\meeting_20260212_222732_diarization.pkl
+2026-02-12 22:32:46 - agents.segmentation_agent - INFO - [segmentation_agent.py:51] - Starting segmentation
+2026-02-12 22:32:46 - agents.segmentation_agent - INFO - [segmentation_agent.py:143] - Merged 128 segments into 55 segments
+2026-02-12 22:32:46 - agents.segmentation_agent - DEBUG - [segmentation_agent.py:175] - Split segment of 47.52s into 2 parts
+2026-02-12 22:32:46 - agents.segmentation_agent - DEBUG - [segmentation_agent.py:175] - Split segment of 43.12s into 2 parts
+2026-02-12 22:32:46 - agents.segmentation_agent - INFO - [segmentation_agent.py:202] - Normalized 4 speaker labels
+2026-02-12 22:32:46 - agents.segmentation_agent - INFO - [segmentation_agent.py:239] - Exported 57 audio segments to data\segments\meeting_20260212_222732
+2026-02-12 22:32:46 - agents.segmentation_agent - INFO - [segmentation_agent.py:90] - Segmentation complete: 57 segments created
+2026-02-12 22:32:46 - agents.transcription_agent - INFO - [transcription_agent.py:58] - Starting transcription
+2026-02-12 22:32:46 - agents.transcription_agent - INFO - [transcription_agent.py:92] - Using whisper for transcription
+2026-02-12 22:32:46 - agents.transcription_agent - INFO - [transcription_agent.py:96] - Transcribing segment 1/57
+2026-02-12 22:32:46 - models.transcription.whisper_wrapper - INFO - [whisper_wrapper.py:67] - Transcribing data\segments\meeting_20260212_222732\segment_0000_Speaker_4.wav
+2026-02-12 22:32:47 - faster_whisper - INFO - [transcribe.py:881] - Processing audio with duration 00:00.625
+2026-02-12 22:32:47 - models.transcription.whisper_wrapper - ERROR - [whisper_wrapper.py:111] - Transcription failed: Library cublas64_12.dll is not found or cannot be loaded
+2026-02-12 22:32:47 - agents.transcription_agent - ERROR - [transcription_agent.py:113] - Failed to transcribe segment 0: Library cublas64_12.dll is not found or cannot be loaded
+2026-02-12 22:32:47 - agents.transcription_agent - INFO - [transcription_agent.py:96] - Transcribing segment 2/57
+2026-02-12 22:32:47 - models.transcription.whisper_wrapper - INFO - [whisper_wrapper.py:67] - Transcribing data\segments\meeting_20260212_222732\segment_0001_Speaker_1.wav
+2026-02-12 22:32:47 - faster_whisper - INFO - [transcribe.py:881] - Processing audio with duration 00:25.025
+2026-02-13 16:45:37 - __main__ - INFO - [run_meeting_transcriber.py:192] - ============================================================
+2026-02-13 16:45:37 - __main__ - INFO - [run_meeting_transcriber.py:193] - Meeting Transcriber Pipeline
+2026-02-13 16:45:37 - __main__ - INFO - [run_meeting_transcriber.py:194] - ============================================================
+2026-02-13 16:45:37 - __main__ - INFO - [run_meeting_transcriber.py:203] - Loading configuration...
+2026-02-13 16:45:37 - __main__ - INFO - [run_meeting_transcriber.py:207] - Processing: data\downloads\test_audio_1.mp3
+2026-02-13 16:45:37 - __main__ - INFO - [run_meeting_transcriber.py:217] - Creating workflow...
+2026-02-13 16:45:37 - graph.workflow - INFO - [workflow.py:32] - Initializing agents...
+2026-02-13 16:45:37 - models.diarization.pyannote_wrapper - INFO - [pyannote_wrapper.py:51] - Initializing pyannote pipeline on cuda
+2026-02-13 16:45:38 - models.diarization.pyannote_wrapper - ERROR - [pyannote_wrapper.py:64] - Failed to load pyannote pipeline: Torch not compiled with CUDA enabled
+2026-02-13 17:03:52 - __main__ - INFO - [run_meeting_transcriber.py:192] - ============================================================
+2026-02-13 17:03:52 - __main__ - INFO - [run_meeting_transcriber.py:193] - Meeting Transcriber Pipeline
+2026-02-13 17:03:52 - __main__ - INFO - [run_meeting_transcriber.py:194] - ============================================================
+2026-02-13 17:03:52 - __main__ - INFO - [run_meeting_transcriber.py:203] - Loading configuration...
+2026-02-13 17:03:52 - __main__ - INFO - [run_meeting_transcriber.py:207] - Processing: data\downloads\test_audio_1.mp3
+2026-02-13 17:03:52 - __main__ - INFO - [run_meeting_transcriber.py:217] - Creating workflow...
+2026-02-13 17:03:52 - graph.workflow - INFO - [workflow.py:32] - Initializing agents...
+2026-02-13 17:03:52 - models.diarization.pyannote_wrapper - INFO - [pyannote_wrapper.py:51] - Initializing pyannote pipeline on cuda
+2026-02-13 17:03:53 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/speaker-diarization-3.1/resolve/main/config.yaml "HTTP/1.1 401 Unauthorized"
+2026-02-13 17:03:53 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/segmentation-3.0/resolve/main/pytorch_model.bin "HTTP/1.1 401 Unauthorized"
+2026-02-13 17:03:54 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/main/plda/xvec_transform.npz "HTTP/1.1 401 Unauthorized"
+2026-02-13 17:03:54 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/main/plda/plda.npz "HTTP/1.1 401 Unauthorized"
+2026-02-13 17:03:54 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-02-13 17:03:55 - agents.diarization_agent - INFO - [diarization_agent.py:39] - Diarization agent initialized
+2026-02-13 17:03:55 - agents.segmentation_agent - INFO - [segmentation_agent.py:39] - Segmentation agent initialized
+2026-02-13 17:03:55 - models.transcription.whisper_wrapper - INFO - [whisper_wrapper.py:35] - Loading Whisper tiny (faster) on cuda
+2026-02-13 17:03:55 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/revision/main "HTTP/1.1 200 OK"
+2026-02-13 17:03:55 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-13 17:03:55 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-13 17:03:55 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/model.bin "HTTP/1.1 302 Found"
+2026-02-13 17:03:55 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-02-13 17:03:56 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/config.json "HTTP/1.1 200 OK"
+2026-02-13 17:03:56 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json "HTTP/1.1 200 OK"
+2026-02-13 17:03:56 - httpx - INFO - [_client.py:1025] - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt "HTTP/1.1 200 OK"
+2026-02-13 17:03:56 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/config.json "HTTP/1.1 200 OK"
+2026-02-13 17:03:56 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt "HTTP/1.1 200 OK"
+2026-02-13 17:03:56 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json "HTTP/1.1 200 OK"
+2026-02-13 17:03:56 - httpx - INFO - [_client.py:1025] - HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/xet-read-token/d90ca5fe260221311c53c58e660288d3deb8d356 "HTTP/1.1 200 OK"
+2026-02-13 17:04:24 - agents.transcription_agent - INFO - [transcription_agent.py:46] - Transcription agent initialized with Whisper
+2026-02-13 17:04:26 - models.llm.ollama_client - INFO - [ollama_client.py:42] - Connected to Ollama at http://localhost:11434
+2026-02-13 17:04:26 - agents.speaker_summary_agent - INFO - [speaker_summary_agent.py:36] - Speaker summary agent initialized with gemma3n-e2b
+2026-02-13 17:04:28 - models.llm.ollama_client - INFO - [ollama_client.py:42] - Connected to Ollama at http://localhost:11434
+2026-02-13 17:04:28 - agents.meeting_summary_agent - INFO - [meeting_summary_agent.py:35] - Meeting summary agent initialized with gemma3n-e2b
+2026-02-13 17:04:28 - agents.quality_control_agent - INFO - [quality_control_agent.py:35] - Quality control agent initialized
+2026-02-13 17:04:28 - graph.workflow - INFO - [workflow.py:70] - Building LangGraph workflow...
+2026-02-13 17:04:28 - graph.workflow - INFO - [workflow.py:109] - LangGraph workflow built successfully
+2026-02-13 17:04:28 - graph.workflow - INFO - [workflow.py:61] - Workflow initialized successfully
+2026-02-13 17:04:28 - __main__ - INFO - [run_meeting_transcriber.py:220] - Starting processing...
+2026-02-13 17:04:28 - graph.workflow - INFO - [workflow.py:145] - Starting workflow for data\downloads\test_audio_1.mp3
+2026-02-13 17:04:28 - agents.diarization_agent - INFO - [diarization_agent.py:51] - Starting diarization for data\downloads\test_audio_1.mp3
+2026-02-13 17:04:28 - models.diarization.pyannote_wrapper - INFO - [pyannote_wrapper.py:90] - Converting data\downloads\test_audio_1.mp3 to 16kHz mono WAV format at data\downloads\test_audio_1_converted.wav
+2026-02-13 17:04:29 - models.diarization.pyannote_wrapper - INFO - [pyannote_wrapper.py:94] - Starting diarization for data\downloads\test_audio_1_converted.wav
+2026-02-13 17:04:46 - models.diarization.pyannote_wrapper - INFO - [pyannote_wrapper.py:117] - Diarization complete: 128 segments, 4 speakers
+2026-02-13 17:04:46 - agents.diarization_agent - INFO - [diarization_agent.py:97] - Diarization complete: 128 segments, 4 speakers
+2026-02-13 17:04:46 - agents.diarization_agent - INFO - [diarization_agent.py:107] - Cached diarization to data\cache\meeting_20260213_170352_diarization.pkl
+2026-02-13 17:04:46 - agents.segmentation_agent - INFO - [segmentation_agent.py:51] - Starting segmentation
+2026-02-13 17:04:47 - agents.segmentation_agent - INFO - [segmentation_agent.py:143] - Merged 128 segments into 55 segments
+2026-02-13 17:04:47 - agents.segmentation_agent - DEBUG - [segmentation_agent.py:175] - Split segment of 47.52s into 2 parts
+2026-02-13 17:04:47 - agents.segmentation_agent - DEBUG - [segmentation_agent.py:175] - Split segment of 43.12s into 2 parts
+2026-02-13 17:04:47 - agents.segmentation_agent - INFO - [segmentation_agent.py:202] - Normalized 4 speaker labels
+2026-02-13 17:04:47 - agents.segmentation_agent - INFO - [segmentation_agent.py:239] - Exported 57 audio segments to data\segments\meeting_20260213_170352
+2026-02-13 17:04:47 - agents.segmentation_agent - INFO - [segmentation_agent.py:90] - Segmentation complete: 57 segments created
+2026-02-13 17:04:47 - agents.transcription_agent - INFO - [transcription_agent.py:58] - Starting transcription
+2026-02-13 17:04:47 - agents.transcription_agent - INFO - [transcription_agent.py:92] - Using whisper for transcription
+2026-02-13 17:04:47 - agents.transcription_agent - INFO - [transcription_agent.py:96] - Transcribing segment 1/57
+2026-02-13 17:04:47 - models.transcription.whisper_wrapper - INFO - [whisper_wrapper.py:67] - Transcribing data\segments\meeting_20260213_170352\segment_0000_Speaker_4.wav
+2026-02-13 17:04:47 - faster_whisper - INFO - [transcribe.py:881] - Processing audio with duration 00:00.625
+2026-02-13 17:04:47 - models.transcription.whisper_wrapper - ERROR - [whisper_wrapper.py:111] - Transcription failed: Library cublas64_12.dll is not found or cannot be loaded
+2026-02-13 17:04:47 - agents.transcription_agent - ERROR - [transcription_agent.py:113] - Failed to transcribe segment 0: Library cublas64_12.dll is not found or cannot be loaded
+2026-02-13 17:04:47 - agents.transcription_agent - INFO - [transcription_agent.py:96] - Transcribing segment 2/57
+2026-02-13 17:04:47 - models.transcription.whisper_wrapper - INFO - [whisper_wrapper.py:67] - Transcribing data\segments\meeting_20260213_170352\segment_0001_Speaker_1.wav
+2026-02-13 17:04:47 - faster_whisper - INFO - [transcribe.py:881] - Processing audio with duration 00:25.025

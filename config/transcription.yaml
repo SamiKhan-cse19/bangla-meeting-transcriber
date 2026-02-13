@@ -1,0 +1,25 @@
+# Transcription Configuration
+# Configuration for speech-to-text using Whisper
+
+whisper:
+  model_size: "tiny"  # Options: tiny, base, small, medium, large
+  implementation: "faster"  # Options: openai, faster
+  device: "cuda"  # Options: cpu, cuda
+  compute_type: "int8"  # For faster-whisper: int8, float16, float32
+
+settings:
+  language: null  # null for auto-detection, or specify: en, es, fr, etc.
+  word_timestamps: false
+  initial_prompt: null  # Optional prompt to guide transcription
+  quality_threshold: 0.6  # Threshold for model selection
+
+cache:
+  enabled: true
+  directory: "data/cache"
+
+# Model selection strategy
+model_selection:
+  # If audio quality < threshold, use Whisper (more robust)
+  # If audio quality >= threshold, could use faster model
+  default_model: "whisper"
+  fallback_model: "whisper"

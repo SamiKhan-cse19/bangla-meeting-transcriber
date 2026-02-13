@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  # Ollama service for LLM inference
+  ollama:
+    image: ollama/ollama:latest
+    container_name: meeting-transcriber-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+    networks:
+      - meeting-transcriber-net
+    # Pull model on startup
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        ollama serve &
+        sleep 5
+        ollama pull gemma2:9b
+        wait
+
+  # Main application
+  meeting-transcriber:
+    build: .
+    container_name: meeting-transcriber-app
+    depends_on:
+      - ollama
+    environment:
+      - HF_AUTH_TOKEN=${HF_AUTH_TOKEN}
+      - OLLAMA_BASE_URL=http://ollama:11434
+    volumes:
+      # Mount data directories
+      - ./data:/app/data
+      - ./config:/app/config
+      - ./logs:/app/logs
+    networks:
+      - meeting-transcriber-net
+    command: python pipelines/run_meeting_transcriber.py /app/data/raw_audio/sample.mp3
+
+networks:
+  meeting-transcriber-net:
+    driver: bridge
+
+volumes:
+  ollama-data:
+    driver: local

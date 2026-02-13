@@ -1,0 +1,43 @@
+# LLM Configuration
+# Configuration for local LLM inference using Ollama
+
+ollama:
+  base_url: "http://localhost:11434"
+  model: "gemma3n-e2b"  # Gemma 3n via Ollama
+  timeout: 300  # seconds
+
+summarization:
+  temperature: 0.3  # Lower for more focused summaries
+  max_tokens: null  # null for no limit
+  
+speaker_summary:
+  temperature: 0.3
+  focus_areas:
+    - "Key decisions and opinions"
+    - "Action items"
+    - "Important questions"
+    - "Main points"
+  ignore:
+    - "Fillers and pleasantries"
+    - "Off-topic discussion"
+
+meeting_summary:
+  temperature: 0.3
+  include:
+    - "Executive summary"
+    - "Key decisions"
+    - "Action items"
+    - "Open questions"
+    - "Next steps"
+
+# Prompts
+prompts:
+  speaker_summary_system: |
+    You are an expert meeting analyst. Your task is to summarize a speaker's 
+    contributions to a meeting. Focus on key decisions, action items, important 
+    questions, and main points. Ignore fillers and off-topic discussion.
+  
+  meeting_summary_system: |
+    You are an expert meeting analyst. Create a comprehensive meeting summary 
+    that captures the essence of the discussion, key decisions, action items, 
+    and open questions.
